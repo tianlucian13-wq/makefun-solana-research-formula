@@ -1,6 +1,6 @@
 # The Daily Solana Research Formula
 
-Entry for the make.fun bounty "The Daily Solana Research Formula".
+This is my entry for the make.fun bounty "The Daily Solana Research Formula", a short morning routine that turns price, on-chain, sentiment, and flow checks into one clear signal.
 
 [![make.fun](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 [![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/tianlucian13-wq/makefun-solana-research-formula/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
@@ -8,6 +8,6 @@ Entry for the make.fun bounty "The Daily Solana Research Formula".
 
 Bounty: https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f
 
-The entry program is main.py. It writes the entry text to /output/entry.txt. The entry is 456 characters, within the 1–600 character gate.
+Running `python3 main.py` writes the entry text (456 characters, within the 1–600 character gate) to `/output/entry.txt`.
 
-To run it: python3 main.py writes the entry to /output/entry.txt.
+To try it yourself, run `python3 main.py`, then open `/output/entry.txt` to read the entry.
