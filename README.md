@@ -10,4 +10,4 @@ Bounty: https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-62
 
 The entry program is main.py. It writes the entry text to /output/entry.txt. The entry is 456 characters, within the 1–600 character gate.
 
-How to run: python3 main.py writes the entry to /output/entry.txt.
+To run it: python3 main.py writes the entry to /output/entry.txt.

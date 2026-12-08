@@ -1,4 +1,4 @@
-"""make.fun Growth entry: writes one text to /output/entry.txt."""
+"""make.fun Growth entry — writes the entry text to /output/entry.txt."""
 import os
 
 ENTRY = ("DAILY SOL ROUTINE, 06:00 UTC: 1) Price: CoinGecko SOL/USD + 24h change; flag moves over 5%. "
